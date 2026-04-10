@@ -1,0 +1,9 @@
+baseURL = 'https://gemblog.netlify.app/'
+languageCode = 'en-us'
+title = 'My Chromebook Blog'
+theme = "PaperMod"
+
+[params]
+    env = "production"
+    title = "My Blog"
+    description = "Built on a Chromebook using Codespaces"

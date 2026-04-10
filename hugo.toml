@@ -7,3 +7,14 @@ theme = "PaperMod"
     env = "production"
     title = "My Blog"
     description = "Built on a Chromebook using Codespaces"
+    
+    # Modern Features
+    ShowCodeCopyButtons = true
+    ShowReadingTime = true
+    ShowShareButtons = true
+    ShowPostNavLinks = true
+    displayFullContent = false
+    
+    [params.homeInfoParams]
+        Title = "Hi there \U0001F44B"
+        Content = "Welcome to my blog built with Hugo and PaperMod."
